@@ -1,0 +1,30 @@
+{
+  "world": {
+    "path": "assets/world.8899eac046f5.gz",
+    "bytes": 20801609,
+    "rawBytes": 44792255,
+    "sha256": "8899eac046f58543bcaf0bcbbb881a3a77035480b96a824897c0b9499db3062b",
+    "rawSha256": "0e4560c76b90e358ff6a828433d4405ced495f50e2c40c8d592a06cff9de81c9"
+  },
+  "GOLF": {
+    "path": "assets/GOLF.53075bd8e9a8.gz",
+    "bytes": 18506222,
+    "rawBytes": 32057386,
+    "sha256": "53075bd8e9a8187d86ea42e653a4012e29740513c97441685e02ef5403188f55",
+    "rawSha256": "bffdaef7bf22ae4c7de92ebbd36383ff5ebee933668a02f01889c47a8ee4996b"
+  },
+  "BMW": {
+    "path": "assets/BMW.4cf93fc12b7c.gz",
+    "bytes": 23678941,
+    "rawBytes": 53560660,
+    "sha256": "4cf93fc12b7cefeb1f5612dbcc7ea708d78d29ee9ef6a2a67e0e388526a4ac59",
+    "rawSha256": "66ec2faf262479009bf1248b91bd31c7b577787a3e63052a08d2c095c05ebdb6"
+  },
+  "ASTON": {
+    "path": "assets/ASTON.df98b59337ff.gz",
+    "bytes": 25269137,
+    "rawBytes": 59435552,
+    "sha256": "df98b59337ff252184d20ed2c0443a5be5faab9bc7b9d7f6096b40c6d3f76871",
+    "rawSha256": "995eb8722b728c67a46bb81c2339a47407144d2d2c8fd94469e75fdec5403480"
+  }
+}
